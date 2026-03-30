@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohamed Irshad Tharik K | Portfolio</title>
+    <meta
+      name="description"
+      content="Modern developer portfolio for Mohamed Irshad Tharik K."
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Animated background -->
+    <canvas id="bgParticles" aria-hidden="true"></canvas>
+
+    <!-- Sticky navbar -->
+    <header class="navbar">
+      <nav class="nav-inner">
+        <a class="brand" href="#home" data-navlink>
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Tharik</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" role="navigation" aria-label="Primary">
+          <a href="#home" data-navlink>Home</a>
+          <a href="#about" data-navlink>About</a>
+          <a href="#skills" data-navlink>Skills</a>
+          <a href="#projects" data-navlink>Projects</a>
+          <a href="#contact" data-navlink>Contact</a>
+          <a class="nav-cta" href="login.html" data-navlink>Login</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page">
+      <!-- Home -->
+      <section id="home" class="section home-section" data-section>
+        <div class="container hero">
+          <div class="hero-card reveal" data-reveal>
+            <div class="profile-wrap">
+              <!-- Inline SVG avatar (no extra files needed) -->
+              <img
+                class="profile-img"
+                alt="Profile image"
+                src="data:image/svg+xml,%3Csvg%20xmlns='http%3A//www.w3.org/2000/svg'%20width='320'%20height='320'%20viewBox='0%200%20320%20320'%3E%3Cdefs%3E%3CradialGradient%20id='g'%20cx='50%25'%20cy='40%25'%20r='70%25'%3E%3Cstop%20offset='0%25'%20stop-color='%23ffffff'%20stop-opacity='.95'/%3E%3Cstop%20offset='55%25'%20stop-color='%2363d1ff'%20stop-opacity='.55'/%3E%3Cstop%20offset='100%25'%20stop-color='%232b2f3a'%20stop-opacity='1'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect%20width='320'%20height='320'%20rx='160'%20fill='url(%23g)'/%3E%3Cpath%20d='M160%2070%20c-42%200-76%2034-76%2076%200%2043%2030%2079%2070%2080%20c3%200%206%200%208%200%20c40-1%2074-37%2074-80%200-42-34-76-76-76z'%20fill='%230b1220'%20opacity='.7'/%3E%3Cpath%20d='M70%20270%20c18-56%2060-86%2090-86%20h0%20c30%200%2072%2030%2090%2086%20v20%20H70z'%20fill='%230b1220'%20opacity='.75'/%3E%3Cpath%20d='M120%20128%20c10-16%2030-22%2040-22%2016%200%2030%208%2040%2022'%20fill='none'%20stroke='%23ffffff'%20stroke-width='10'%20stroke-linecap='round'%20opacity='.35'/%3E%3C/svg%3E"
+              />
+              <div class="profile-glow" aria-hidden="true"></div>
+            </div>
+
+            <h1 class="hero-title">Mohamed Irshad Tharik K</h1>
+            <h2 class="hero-subtitle">Aspiring Python Developer</h2>
+
+            <div class="typing-row">
+              <span class="typing-label">Role:&nbsp;</span>
+              <span
+                class="typing"
+                aria-label="Typing role animation"
+                data-typing="Aspiring Python Developer|Python Developer|Problem Solver"
+              ></span>
+            </div>
+
+            <p class="hero-intro">
+              Passionate about building smart and efficient software solutions.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects" data-navlink>
+                Explore Projects
+              </a>
+              <a class="btn btn-secondary" href="#contact" data-navlink>
+                Contact Me
+              </a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat">
+                <div class="stat-value" data-counter="1.0">1.0</div>
+                <div class="stat-label">Year Coding</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value" data-counter="40">40+</div>
+                <div class="stat-label">LeetCode Solutions</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value" data-counter="12">12+</div>
+                <div class="stat-label">Mini Projects</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section" data-section>
+        <div class="container grid-2">
+          <div class="glass-card reveal" data-reveal="left">
+            <h3 class="section-title">About</h3>
+            <p class="section-text">
+              I am a 2nd year student at <strong>Sri Sairam Engineering College</strong>.
+              I’m interested in Python development, problem solving, and real-world
+              applications.
+            </p>
+            <p class="section-text">
+              I love building clean solutions, optimizing performance, and turning ideas
+              into working software.
+            </p>
+          </div>
+
+          <div class="glass-card glass-accent reveal" data-reveal="right">
+            <h3 class="section-title">What I’m Learning</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <strong>Python</strong>
+                  <span class="muted">Basics -> Data Structures</span>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <strong>Problem Solving</strong>
+                  <span class="muted">Algorithms & patterns</span>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <strong>Real Projects</strong>
+                  <span class="muted">IoT + automation simulations</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section" data-section>
+        <div class="container">
+          <h3 class="section-title center reveal" data-reveal>Skills</h3>
+
+          <div class="skills-grid">
+            <div class="glass-card reveal" data-reveal>
+              <h4 class="skill-title">Python</h4>
+              <div class="skill-bar" data-percent="92" aria-label="Python proficiency">
+                <span></span>
+              </div>
+              <p class="skill-desc muted">
+                Clean code, OOP, scripts, and automation.
+              </p>
+            </div>
+
+            <div class="glass-card reveal" data-reveal>
+              <h4 class="skill-title">HTML, CSS, JavaScript</h4>
+              <div class="skill-bar" data-percent="84" aria-label="Web proficiency">
+                <span></span>
+              </div>
+              <p class="skill-desc muted">
+                Responsive UI, animations, and interactive forms.
+              </p>
+            </div>
+
+            <div class="glass-card reveal" data-reveal>
+              <h4 class="skill-title">Problem Solving</h4>
+              <div class="skill-bar" data-percent="88" aria-label="Problem solving proficiency">
+                <span></span>
+              </div>
+              <p class="skill-desc muted">
+                Data structures, reasoning, and optimized logic.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section" data-section>
+        <div class="container">
+          <h3 class="section-title center reveal" data-reveal>Projects</h3>
+
+          <div class="projects-grid">
+            <article class="project-card reveal" data-reveal>
+              <div class="project-left"></div>
+              <div class="project-body">
+                <h4 class="project-title">Smart Water Leak Detection System</h4>
+                <p class="project-meta muted">IoT based simulation project</p>
+                <p class="project-desc">
+                  A simulated IoT solution that detects leak patterns using sensor
+                  thresholds and provides alerts for quick response.
+                </p>
+                <div class="project-actions">
+                  <button class="btn btn-primary btn-sm" data-project="leak">
+                    View Project
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-reveal>
+              <div class="project-left"></div>
+              <div class="project-body">
+                <h4 class="project-title">Premium Portfolio UI Demo</h4>
+                <p class="project-meta muted">Animations + glassmorphism</p>
+                <p class="project-desc">
+                  A polished single-page interface with smooth scroll, scroll reveals,
+                  particles background, and interactive progress indicators.
+                </p>
+                <div class="project-actions">
+                  <button class="btn btn-secondary btn-sm" data-project="portfolio">
+                    View Project
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-reveal>
+              <div class="project-left"></div>
+              <div class="project-body">
+                <h4 class="project-title">Python Practice Toolkit</h4>
+                <p class="project-meta muted">Problem solving</p>
+                <p class="project-desc">
+                  A collection of reusable templates for algorithms, debugging helpers,
+                  and structured solutions.
+                </p>
+                <div class="project-actions">
+                  <button class="btn btn-primary btn-sm" data-project="toolkit">
+                    View Project
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section" data-section>
+        <div class="container grid-2">
+          <div class="glass-card reveal" data-reveal>
+            <h3 class="section-title">Contact</h3>
+            <p class="section-text muted">
+              Feel free to reach out. I’m open to Python projects, internships, and
+              collaborations.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">✉</div>
+                <div>
+                  <div class="contact-label">Email</div>
+                  <a class="contact-link" href="mailto:mohamedirshadtharik@gmail.com"
+                    >mohamedirshadtharik@gmail.com</a
+                  >
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">☎</div>
+                <div>
+                  <div class="contact-label">Phone</div>
+                  <a class="contact-link" href="tel:8072195662">8072195662</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">in</div>
+                <div>
+                  <div class="contact-label">LinkedIn</div>
+                  <a class="contact-link" href="#" rel="noopener noreferrer"
+                    >linkedin.com/in/your-profile</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card glass-accent reveal" data-reveal>
+            <form class="contact-form" id="contactForm" novalidate>
+              <h3 class="section-title">Send a Message</h3>
+
+              <label class="field">
+                <span class="field-label">Name</span>
+                <input type="text" name="name" autocomplete="name" required />
+                <span class="field-error" aria-live="polite"></span>
+              </label>
+
+              <label class="field">
+                <span class="field-label">Email</span>
+                <input type="email" name="email" autocomplete="email" required />
+                <span class="field-error" aria-live="polite"></span>
+              </label>
+
+              <label class="field">
+                <span class="field-label">Message</span>
+                <textarea name="message" rows="5" required></textarea>
+                <span class="field-error" aria-live="polite"></span>
+              </label>
+
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">
+                  Submit Message
+                </button>
+                <p class="form-note muted" id="formNote" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> Mohamed Irshad Tharik K. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <!-- Project modal -->
+    <div class="modal" id="projectModal" aria-hidden="true">
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-label="Project details">
+        <div class="modal-header">
+          <h3 class="modal-title" id="modalTitle">Project</h3>
+          <button class="icon-btn" id="modalClose" aria-label="Close modal">
+            ✕
+          </button>
+        </div>
+        <div class="modal-body">
+          <p class="modal-desc" id="modalDesc"></p>
+          <ul class="modal-list" id="modalList"></ul>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" id="modalOk">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+

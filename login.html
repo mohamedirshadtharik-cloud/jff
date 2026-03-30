@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Mohamed Irshad Tharik K</title>
+    <meta
+      name="description"
+      content="Login page for Mohamed Irshad Tharik K portfolio."
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <canvas id="bgParticles" aria-hidden="true"></canvas>
+
+    <main class="page">
+      <section class="section" data-section style="padding-top: 90px">
+        <div class="container" style="max-width: 960px">
+          <div
+            class="glass-card glass-accent reveal"
+            data-reveal
+            style="padding: 26px"
+          >
+            <div class="grid-2" style="align-items: center">
+              <div>
+                <h1 class="hero-title" style="margin: 0 0 8px; text-align: left">
+                  Secure Access
+                </h1>
+                <p class="section-text muted" style="margin-top: 0">
+                  Enter your credentials to view the portfolio.
+                </p>
+
+                <div class="hero-stats" style="margin-top: 18px; grid-template-columns: 1fr">
+                  <div class="stat" style="background: rgba(255,255,255,0.04)">
+                    <div class="stat-value" style="font-size: 16px">Demo Credentials</div>
+                    <div class="stat-label">Username: <strong>tharik</strong></div>
+                    <div class="stat-label">Password: <strong>tharik123</strong></div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <form class="contact-form" id="loginForm" novalidate>
+                  <h3 class="section-title">Login</h3>
+
+                  <label class="field">
+                    <span class="field-label">Username</span>
+                    <input
+                      type="text"
+                      name="username"
+                      autocomplete="username"
+                      required
+                      placeholder="tharik"
+                    />
+                  </label>
+
+                  <label class="field">
+                    <span class="field-label">Password</span>
+                    <input
+                      type="password"
+                      name="password"
+                      autocomplete="current-password"
+                      required
+                      placeholder="tharik123"
+                    />
+                  </label>
+
+                  <div class="form-actions" style="margin-top: 10px">
+                    <button class="btn btn-primary" type="submit">
+                      Enter Portfolio
+                    </button>
+                  </div>
+
+                  <p id="loginError" class="form-note muted" aria-live="polite" style="margin-top: 10px"></p>
+                  <p class="form-note muted" style="margin-top: 10px; font-size: 12px">
+                    This is a front-end demo login (no backend).
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <div style="height: 16px"></div>
+
+          <footer class="footer">
+            <div class="container footer-inner">
+              <span>
+                © <span id="year"></span> Mohamed Irshad Tharik K. All rights reserved.
+              </span>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
